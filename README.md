@@ -136,6 +136,13 @@ npm run typecheck  # type-check without emitting
 
 Requires Node ≥ 20. The project is ESM (`"type": "module"`).
 
+There is also a runnable demo:
+
+```bash
+npm run demo                       # canned showcase
+node dist/examples/demo.js "\\d+" "a12b345"   # ad-hoc, after a build
+```
+
 ## Usage
 
 ```ts
